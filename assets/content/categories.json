@@ -1,0 +1,104 @@
+{
+  "categories": [
+    {
+      "id": "colors",
+      "title": "Colors",
+      "icon": "color_lens",
+      "emoji": "🌈",
+      "accentStart": "#FF9EC1",
+      "accentEnd": "#FFC078",
+      "lessonsFile": "colors/lessons_colors.json",
+      "sticker": "assets/images/stickers/colors.png"
+    },
+    {
+      "id": "alphabet",
+      "title": "Alphabet",
+      "icon": "abc",
+      "emoji": "🔤",
+      "accentStart": "#AFC7FF",
+      "accentEnd": "#C6A3FF",
+      "lessonsFile": "alphabet/lessons_alphabet.json",
+      "sticker": "assets/images/stickers/alphabet.png"
+    },
+    {
+      "id": "family",
+      "title": "Family",
+      "icon": "family_restroom",
+      "emoji": "👨‍👩‍👧",
+      "accentStart": "#FFB7A0",
+      "accentEnd": "#FFA5C0",
+      "lessonsFile": "family/lessons_family.json",
+      "sticker": "assets/images/stickers/family.png"
+    },
+    {
+      "id": "fruits_veggies",
+      "title": "Fruits & Vegetables",
+      "icon": "emoji_food_beverage",
+      "emoji": "🍎",
+      "accentStart": "#9EDB7B",
+      "accentEnd": "#5BC0A6",
+      "lessonsFile": "fruits_veggies/lessons_fruits_veggies.json",
+      "sticker": "assets/images/stickers/fruits_veggies.png"
+    },
+    {
+      "id": "calendar",
+      "title": "Months & Weekdays",
+      "icon": "calendar_month",
+      "emoji": "📅",
+      "accentStart": "#F4C381",
+      "accentEnd": "#E3A3A3",
+      "lessonsFile": "calendar/lessons_calendar.json",
+      "sticker": "assets/images/stickers/calendar.png"
+    },
+    {
+      "id": "directions",
+      "title": "Directions",
+      "icon": "explore",
+      "emoji": "🧭",
+      "accentStart": "#9BD8FF",
+      "accentEnd": "#74B9FF",
+      "lessonsFile": "directions/lessons_directions.json",
+      "sticker": "assets/images/stickers/directions.png"
+    },
+    {
+      "id": "pronouns",
+      "title": "Pronouns",
+      "icon": "face",
+      "emoji": "🙂",
+      "accentStart": "#C9B6FF",
+      "accentEnd": "#8BD3E6",
+      "lessonsFile": "pronouns/lessons_pronouns.json",
+      "sticker": "assets/images/stickers/pronouns.png"
+    },
+    {
+      "id": "numbers",
+      "title": "Numbers",
+      "icon": "numbers",
+      "emoji": "🔢",
+      "accentStart": "#FFE28A",
+      "accentEnd": "#B4E1A3",
+      "lessonsFile": "numbers/lessons_numbers.json",
+      "sticker": "assets/images/stickers/numbers.png"
+    },
+    {
+      "id": "verbs",
+      "title": "Verbs",
+      "icon": "bolt",
+      "emoji": "⚡",
+      "accentStart": "#FFB58A",
+      "accentEnd": "#FF9A8B",
+      "lessonsFile": "verbs/lessons_verbs.json",
+      "sticker": "assets/images/stickers/verbs.png"
+    },
+    {
+      "id": "prepositions",
+      "title": "Prepositions",
+      "icon": "swap_horiz",
+      "emoji": "↔️",
+      "accentStart": "#B3F2D2",
+      "accentEnd": "#90E0EF",
+      "lessonsFile": "prepositions/lessons_prepositions.json",
+      "sticker": "assets/images/stickers/prepositions.png"
+    }
+  ]
+}

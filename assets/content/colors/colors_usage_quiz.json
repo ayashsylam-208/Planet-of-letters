@@ -1,0 +1,40 @@
+{
+  "lessonId": "colors_usage",
+  "questions": [
+    {
+      "id": "balloon_sentence",
+      "type": "cloze",
+      "prompt": "The ___ balloon is flying.",
+      "choices": ["red", "blue", "yellow"],
+      "answer": "red"
+    },
+    {
+      "id": "tree_sentence",
+      "type": "cloze",
+      "prompt": "The tree has ___ leaves.",
+      "choices": ["green", "orange", "purple"],
+      "answer": "green"
+    },
+    {
+      "id": "bird_sentence",
+      "type": "cloze",
+      "prompt": "I see a ___ bird.",
+      "choices": ["blue", "gray", "black"],
+      "answer": "blue"
+    },
+    {
+      "id": "hat_sentence",
+      "type": "cloze",
+      "prompt": "She wears a ___ hat.",
+      "choices": ["purple", "white", "brown"],
+      "answer": "purple"
+    },
+    {
+      "id": "mix_question",
+      "type": "order",
+      "prompt": "Order the colors from light to dark.",
+      "choices": ["white", "gray", "black"],
+      "answerOrder": ["white", "gray", "black"]
+    }
+  ]
+}

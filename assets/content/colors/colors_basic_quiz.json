@@ -1,0 +1,57 @@
+{
+  "lessonId": "colors_basic",
+  "questions": [
+    {
+      "id": "red_pick",
+      "type": "image_choice",
+      "prompt": "Find the red item.",
+      "choices": [
+        {"id": "red", "image": "assets/images/colors/red.png"},
+        {"id": "blue", "image": "assets/images/colors/blue.png"},
+        {"id": "green", "image": "assets/images/colors/green.png"}
+      ],
+      "answer": "red"
+    },
+    {
+      "id": "yellow_pick",
+      "type": "image_choice",
+      "prompt": "Tap yellow.",
+      "choices": [
+        {"id": "yellow", "image": "assets/images/colors/yellow.png"},
+        {"id": "purple", "image": "assets/images/colors/purple.png"},
+        {"id": "orange", "image": "assets/images/colors/orange.png"}
+      ],
+      "answer": "yellow"
+    },
+    {
+      "id": "blue_word",
+      "type": "word_choice",
+      "prompt": "Which word says blue?",
+      "choices": ["Red", "Blue", "Green"],
+      "answer": "Blue"
+    },
+    {
+      "id": "green_match",
+      "type": "audio_choice",
+      "prompt": "Listen and tap the color.",
+      "audio": "assets/sounds/colors/green.mp3",
+      "choices": [
+        {"id": "green", "image": "assets/images/colors/green.png"},
+        {"id": "orange", "image": "assets/images/colors/orange.png"},
+        {"id": "pink", "image": "assets/images/colors/pink.png"}
+      ],
+      "answer": "green"
+    },
+    {
+      "id": "orange_pick",
+      "type": "image_choice",
+      "prompt": "Tap orange.",
+      "choices": [
+        {"id": "orange", "image": "assets/images/colors/orange.png"},
+        {"id": "purple", "image": "assets/images/colors/purple.png"},
+        {"id": "red", "image": "assets/images/colors/red.png"}
+      ],
+      "answer": "orange"
+    }
+  ]
+}

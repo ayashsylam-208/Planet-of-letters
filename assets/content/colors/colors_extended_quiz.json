@@ -1,0 +1,49 @@
+{
+  "lessonId": "colors_extended",
+  "questions": [
+    {
+      "id": "pink_word",
+      "type": "word_choice",
+      "prompt": "Pick the word that says pink.",
+      "choices": ["Pink", "Brown", "Gray"],
+      "answer": "Pink"
+    },
+    {
+      "id": "brown_image",
+      "type": "image_choice",
+      "prompt": "Which one is brown?",
+      "choices": [
+        {"id": "brown", "image": "assets/images/colors/brown.png"},
+        {"id": "white", "image": "assets/images/colors/white.png"},
+        {"id": "black", "image": "assets/images/colors/black.png"}
+      ],
+      "answer": "brown"
+    },
+    {
+      "id": "gray_audio",
+      "type": "audio_choice",
+      "prompt": "Listen and tap the color.",
+      "audio": "assets/sounds/colors/gray.mp3",
+      "choices": [
+        {"id": "gray", "image": "assets/images/colors/gray.png"},
+        {"id": "blue", "image": "assets/images/colors/blue.png"},
+        {"id": "pink", "image": "assets/images/colors/pink.png"}
+      ],
+      "answer": "gray"
+    },
+    {
+      "id": "turquoise_word",
+      "type": "word_choice",
+      "prompt": "Select the word turquoise.",
+      "choices": ["Turquoise", "Purple", "Green"],
+      "answer": "Turquoise"
+    },
+    {
+      "id": "light_dark",
+      "type": "word_choice",
+      "prompt": "Which shade is darker?",
+      "choices": ["Black", "White"],
+      "answer": "Black"
+    }
+  ]
+}

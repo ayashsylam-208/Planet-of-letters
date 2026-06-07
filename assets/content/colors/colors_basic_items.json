@@ -1,0 +1,54 @@
+{
+  "lessonId": "colors_basic",
+  "activity": "tap_correct",
+  "items": [
+    {
+      "id": "red",
+      "text": "Red",
+      "image": "assets/images/colors/red.png",
+      "audio": "assets/sounds/colors/red.mp3",
+      "example": "Red apple",
+      "level": 1
+    },
+    {
+      "id": "blue",
+      "text": "Blue",
+      "image": "assets/images/colors/blue.png",
+      "audio": "assets/sounds/colors/blue.mp3",
+      "example": "Blue sky",
+      "level": 1
+    },
+    {
+      "id": "yellow",
+      "text": "Yellow",
+      "image": "assets/images/colors/yellow.png",
+      "audio": "assets/sounds/colors/yellow.mp3",
+      "example": "Yellow sun",
+      "level": 1
+    },
+    {
+      "id": "green",
+      "text": "Green",
+      "image": "assets/images/colors/green.png",
+      "audio": "assets/sounds/colors/green.mp3",
+      "example": "Green leaf",
+      "level": 1
+    },
+    {
+      "id": "orange",
+      "text": "Orange",
+      "image": "assets/images/colors/orange.png",
+      "audio": "assets/sounds/colors/orange.mp3",
+      "example": "Orange juice",
+      "level": 1
+    },
+    {
+      "id": "purple",
+      "text": "Purple",
+      "image": "assets/images/colors/purple.png",
+      "audio": "assets/sounds/colors/purple.mp3",
+      "example": "Purple flower",
+      "level": 1
+    }
+  ]
+}

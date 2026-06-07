@@ -1,0 +1,32 @@
+{
+  "categoryId": "colors",
+  "lessons": [
+    {
+      "id": "colors_basic",
+      "title": "Bright Colors",
+      "level": 1,
+      "itemsFile": "colors_basic_items.json",
+      "quizFile": "colors_basic_quiz.json",
+      "recommendedActivity": "tap_correct",
+      "durationMinutes": 3
+    },
+    {
+      "id": "colors_extended",
+      "title": "More Colors & Shades",
+      "level": 2,
+      "itemsFile": "colors_extended_items.json",
+      "quizFile": "colors_extended_quiz.json",
+      "recommendedActivity": "match",
+      "durationMinutes": 4
+    },
+    {
+      "id": "colors_usage",
+      "title": "Colors in Phrases",
+      "level": 3,
+      "itemsFile": "colors_usage_items.json",
+      "quizFile": "colors_usage_quiz.json",
+      "recommendedActivity": "order",
+      "durationMinutes": 5
+    }
+  ]
+}

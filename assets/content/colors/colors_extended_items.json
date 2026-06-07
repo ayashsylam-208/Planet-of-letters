@@ -1,0 +1,60 @@
+{
+  "lessonId": "colors_extended",
+  "activity": "match",
+  "items": [
+    {
+      "id": "pink",
+      "text": "Pink",
+      "image": "assets/images/colors/pink.png",
+      "audio": "assets/sounds/colors/pink.mp3",
+      "example": "Pink flower",
+      "syllables": "pink",
+      "level": 2
+    },
+    {
+      "id": "brown",
+      "text": "Brown",
+      "image": "assets/images/colors/brown.png",
+      "audio": "assets/sounds/colors/brown.mp3",
+      "example": "Brown bear",
+      "syllables": "brown",
+      "level": 2
+    },
+    {
+      "id": "white",
+      "text": "White",
+      "image": "assets/images/colors/white.png",
+      "audio": "assets/sounds/colors/white.mp3",
+      "example": "White snow",
+      "syllables": "white",
+      "level": 2
+    },
+    {
+      "id": "black",
+      "text": "Black",
+      "image": "assets/images/colors/black.png",
+      "audio": "assets/sounds/colors/black.mp3",
+      "example": "Black cat",
+      "syllables": "black",
+      "level": 2
+    },
+    {
+      "id": "gray",
+      "text": "Gray",
+      "image": "assets/images/colors/gray.png",
+      "audio": "assets/sounds/colors/gray.mp3",
+      "example": "Gray cloud",
+      "syllables": "gray",
+      "level": 2
+    },
+    {
+      "id": "turquoise",
+      "text": "Turquoise",
+      "image": "assets/images/colors/turquoise.png",
+      "audio": "assets/sounds/colors/turquoise.mp3",
+      "example": "Turquoise sea",
+      "syllables": "tur-quoise",
+      "level": 2
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "lessonId": "colors_usage",
+  "activity": "order",
+  "items": [
+    {
+      "id": "red_balloon",
+      "sentence": "The red balloon is flying.",
+      "cloze": "The ___ balloon is flying.",
+      "choices": ["red", "blue", "green"],
+      "answer": "red",
+      "image": "assets/images/colors/red_balloon.png",
+      "audio": "assets/sounds/colors/red_balloon.mp3",
+      "level": 3
+    },
+    {
+      "id": "green_tree",
+      "sentence": "The tree has green leaves.",
+      "cloze": "The tree has ___ leaves.",
+      "choices": ["orange", "green", "purple"],
+      "answer": "green",
+      "image": "assets/images/colors/green_tree.png",
+      "audio": "assets/sounds/colors/green_tree.mp3",
+      "level": 3
+    },
+    {
+      "id": "blue_bird",
+      "sentence": "I see a blue bird.",
+      "cloze": "I see a ___ bird.",
+      "choices": ["yellow", "brown", "blue"],
+      "answer": "blue",
+      "image": "assets/images/colors/blue_bird.png",
+      "audio": "assets/sounds/colors/blue_bird.mp3",
+      "level": 3
+    },
+    {
+      "id": "purple_hat",
+      "sentence": "She wears a purple hat.",
+      "cloze": "She wears a ___ hat.",
+      "choices": ["purple", "white", "gray"],
+      "answer": "purple",
+      "image": "assets/images/colors/purple_hat.png",
+      "audio": "assets/sounds/colors/purple_hat.mp3",
+      "level": 3
+    }
+  ]
+}
